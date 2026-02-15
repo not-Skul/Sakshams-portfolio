@@ -52,7 +52,7 @@ const Projects = () => {
   description: "An AI-powered platform that helps aspiring entrepreneurs discover relevant government schemes, funding opportunities, and personalized startup roadmaps — combining intelligent recommendations with a secure full-stack architecture.",
   image: "https://images.unsplash.com/photo-1559136555-9303baea8ebd?q=80&w=1200&auto=format&fit=crop",
   technologies: ["React", "TypeScript", "Flask", "PostgreSQL", "JWT", "Azure", "AI Integration","Fastapi","RAG","containe"],
-  github: "#",
+  github: "https://github.com/not-Skul/FoundersFirst",
   demo: "#"
 }
 
