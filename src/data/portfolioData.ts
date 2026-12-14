@@ -288,6 +288,27 @@ export const PROJECTS: ProjectItem[] = [
     technologies: ['Python', 'XGBoost', 'Scikit-learn', 'GridSearchCV', 'Bayesian Opt', 'Pandas'],
   },
   {
+    title: 'Object Classifier (CIFAR-10)',
+    subtitle: 'Deep Learning Image Classification Web App',
+    category: 'ML & Data',
+    description:
+      'Computer vision model trained on the CIFAR-10 dataset and deployed via Streamlit for real-time image object prediction.',
+    metrics: ['CIFAR-10 Dataset', 'Live Streamlit App'],
+    technologies: ['Python', 'Machine Learning', 'Streamlit', 'Kaggle'],
+    github: 'https://github.com/not-Skul/ObjectClassifier',
+    demo: 'https://cifar10class.streamlit.app/',
+  },
+  {
+    title: 'Amazon-Scraper',
+    subtitle: 'Automated E-Commerce Data Pipeline',
+    category: 'Automation',
+    description:
+      'Automated multi-page Amazon product scraper built with Python and Selenium using stealth techniques to extract structured product datasets for analysis.',
+    metrics: ['Multi-Page Extraction', 'Structured Pandas Export'],
+    technologies: ['Python', 'Selenium', 'Pandas', 'Web Scraping'],
+    github: 'https://github.com/not-Skul/Amazon-Scraper',
+  },
+  {
     title: 'QuizFluence',
     subtitle: 'AI-Powered Interactive Quiz Web App',
     category: 'Web & Full-Stack',
@@ -307,6 +328,16 @@ export const PROJECTS: ProjectItem[] = [
     technologies: ['React', 'shadcn/ui', 'Tailwind CSS'],
     github: 'https://github.com/not-Skul/Dtox',
     demo: 'https://dtox.vercel.app/',
+  },
+  {
+    title: 'Blogify',
+    subtitle: 'Full-Stack Blogging & User Management Platform',
+    category: 'Web & Full-Stack',
+    description:
+      'Full-featured blog web application with user authentication, post management, and relational SQL persistence built with Python and Flask.',
+    metrics: ['User Auth & CRUD', 'Flask + SQL'],
+    technologies: ['Python', 'Flask', 'SQL'],
+    github: 'https://github.com/not-Skul/Blog_website',
   },
 ];
 
